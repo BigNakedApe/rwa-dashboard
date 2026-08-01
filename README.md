@@ -12,7 +12,7 @@ A polished portfolio-grade **Real World Assets dashboard** designed as a **Teleg
 - **TON Connect wallet UI** via `@tonconnect/ui-react` and a public manifest.
 - **My Portfolio** view with realistic demo RWA positions, value, PnL, APY, chains, and assets.
 - **Market Overview** with total TVL, median APY, tracked protocols, TVL chart, yield comparison, and TVL distribution pie chart.
-- **Compare** page with searchable protocol due-diligence table.
+- **Compare** page with searchable and sortable protocol due-diligence table.
 - **Realistic RWA mocks** for Ondo Finance, Centrifuge, Maple Finance, Goldfinch, Backed, and Tangible.
 - **Responsive dark-first design** with Tailwind CSS, Radix-style UI primitives, Lucide icons, and Framer Motion.
 - **API-ready architecture** split into `components`, `features`, `hooks`, `stores`, `types`, and `lib`.
@@ -36,7 +36,7 @@ src/
   features/portfolio/  Portfolio positions and summary
   features/market/     RWA market overview
   features/charts/     Recharts visualizations
-  features/compare/    Protocol comparison table
+  features/compare/    Sortable protocol comparison table
   hooks/               App hooks placeholder
   stores/              Zustand stores
   types/               TypeScript domain types

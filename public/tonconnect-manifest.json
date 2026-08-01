@@ -1,1 +1,5 @@
-{"url":"https://example.vercel.app","name":"RWA Pulse Dashboard","iconUrl":"https://placehold.co/256x256/0f172a/2dd4bf.png?text=RWA"}
+{
+  "url": "https://example.vercel.app",
+  "name": "RWA Pulse Dashboard",
+  "iconUrl": "https://placehold.co/256x256/0f172a/2dd4bf.png?text=RWA"
+}
